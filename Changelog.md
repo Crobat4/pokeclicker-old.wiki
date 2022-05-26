@@ -1,10 +1,10 @@
 # Crobat fork Changelog
-4/28/2022
+## 4/28/2022
 * Dock added to Shortcuts window
 * Pokeball selection added for each type
 * Oak's Items loadouts increased from 3 to 6
 
-5/24/2022
+## 5/24/2022
 * Some egg exclusive pokémon added in the wild to reflect main games location ([Link](eggExclusives.md))
 * Dungeon tiles size now dynamically changes inside a 300px height container
 * Generic tooltip on locked bosses replaced by the actual requirement
