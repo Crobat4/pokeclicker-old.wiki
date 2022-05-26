@@ -13,6 +13,6 @@
 * Pokéball (by type) menu is collapsed by default
 * Pikachu and Exeggcute now evolves into their alolan forms **only** inside Alola and into the normal ones **only** outside it
 
-5/26/2022
+## 5/26/2022
 * Added Official fork updates (v0.9.4 and v0.9.5)
 * Dungeon loot adjust update reverted: Gen 3+ berries removal from dungeon chests (Poké/Great/Ultra balls added as replacement are kept)
