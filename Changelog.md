@@ -30,3 +30,10 @@
 * Cubone now evolves into Alolan Marowak only in Alola at night, this means Cubone can't evolve at day while the player is in Alola anymore
 * Cubone now evolves into Marowak only outside Alola regardless the time
 * Charjabug now evolves in areas with special magnetic field from Sinnoh, Unova and Kalos
+
+## 6/26/2022
+* Added Official fork update (v0.9.6)
+* Added button to fill hatchery queue automatically according to the selected filters and sorting
+* Added codes to refund gems of removed flutes (You need to have the flutes in a pre v0.9.6 update save to use the codes)
+* EXP rebalance update reverted
+* Fixed shiny checkbox not working as intended in the Profile Card with the new update
