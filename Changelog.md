@@ -4,7 +4,7 @@
 * Added Official fork update (v0.9.7)
 * Added button to empty hatchery queue automatically
 * EXP rebalance fix temporarily reverted
-* Pokémon seen but not caught are now even more noticeable in the Pokédex (less opacity)
+* Pokémon seen but not caught are now even more noticeable in the Pokédex (reduced opacity)
 * Removed codes to refund gems of removed flutes
 
 ## 6/26/2022 - v0.2.5
