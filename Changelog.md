@@ -1,6 +1,6 @@
 # Crobat fork Changelog
 
-##6/29/2022 - v0.2.6
+## 6/29/2022 - v0.2.6
 * Added Official fork update (v0.9.7)
 * Added button to empty hatchery queue automatically
 * EXP rebalance fix temporarily reverted
