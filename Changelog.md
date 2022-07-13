@@ -25,7 +25,7 @@
 * Pokemon seen but not caught are more noticeable in the Pokédex (darkened and greyed out)
 * Added ID number to Pokémon list in the Profile menu
 * Dock is now locked inside dungeons
-* Added Wimpod to the wild (check Egg exclusive page)
+* Added Wimpod to the wild (check Egg exclusives page)
 * Pokémon list in Profile menu is now sorted by ID
 * Shiny selection in Profile menu now working as intended
 * Removed flashing effect on highlighted locations (quests)
