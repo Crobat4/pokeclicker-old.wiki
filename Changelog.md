@@ -1,5 +1,37 @@
 # Crobat fork Changelog
 
+## 7/24/2022 - v0.2.10
+* Pokedex: Pokémon with gender differences can now be filtered
+* Pokedex: Added option to show female sprites
+* Pokedex: Added option to load all Pokémon
+* Profile: Female Pokémon sprite can now be selected
+* Pokédex: UI changes
+* Profile: UI changes
+* Fix: Battle Frontier damage not working properly
+* Fix: Starter not showing its gender
+
+## 7/22/2022 - v0.2.9
+* All Pikachu (Cap) and Ash-Greninja gender type changed
+* Both Nidoran's name change reverted
+* Fix: Save file not generating (save encrypt code shits itself with special characters)
+
+## 7/22/2022 - v0.2.8
+* Fix: Nidoran turning into MissingNo. if you have them in the hatchery prior the update
+
+## 7/22/2022 - v0.2.7
+* Added Official fork updates (v0.9.8 and v0.9.9)
+* Added gender feature (just aesthetic, no gameplay changes around it)
+* Gender properties of Gen 1 - Gen 7 Pokémon, Meltan and Melmetal defined
+* Added sprites with gender differences in Pokédex and Pokémon battles (routes, dungeons, trainers, etc.)
+* Added gender ratio in Pokédex stats
+* Nidoran(M) renamed to Nidoran♂
+* Nidoran(F) renamed to Nidoran♀
+* Pokédex optimized
+* Pokédex layout changed
+* "Hide shiny image" option moved from Pokédex to Settings
+* Evolution Items layout changed
+* Setting to increase game width removed (Official fork added it)
+
 ## 6/29/2022 - v0.2.6
 * Added Official fork update (v0.9.7)
 * Added button to empty hatchery queue automatically
