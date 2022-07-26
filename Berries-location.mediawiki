@@ -58,9 +58,49 @@ Since devs will probably remove them from the official wiki
 |-
 | Distortion World || Nomel || Common || 3.5 || -
 |-
-| Distortion World || Nomel || Common || 3.5 || -
+| Distortion World || Kasib || Legendary || 0.5 || 50 Clears
 |-
-| Distortion World || Nomel || Common || 3.5 || -
+| Distortion World || Haban || Legendary || 0 || 100 Clears
+|-
+| Victory Road Sinnoh || Spelon || Rare || 2.5 || -
+|-
+| Hall of Origin || Starf || Mythic || 0 || 1000 Clears
+|-
+| Fullmoon Island || Payapa || Epic || 1 || 75 Clears
+|-
+| Fullmoon Island || Occa || Legendary || 0.5 || 50 Clears
+|-
+| Fullmoon Island || Rindo || Legendary || 0.5 || 50 Clears
+|-
+| Fullmoon Island || Passho || Legendary || 0.5 || 100 Clears
+|-
+| Fullmoon Island || Wacan || Legendary || 0.5 || 100 Clears
+|-
+| Fullmoon Island || Yache || Legendary || 0.5 || 100 Clears
+|-
+| Newmoon Island || Colbur || Epic || 1 || 50 Clears
+|-
+| Newmoon Island || Shuca|| Legendary || 0.5 || 50 Clears
+|-
+| Newmoon Island || Coba || Legendary || 0.5 || 50 Clears
+|-
+| Newmoon Island || Kebia || Legendary || 0.5 || 75 Clears
+|-
+| Newmoon Island || Chople || Legendary || 0.5 || 150 Clears
+|-
+| Flower Paradise || Rindo || Epic || 1 || 50 Clears
+|-
+| Flower Paradise || Coba || Legendary || 0.75 || 50 Clears
+|-
+| Flower Paradise || Tanga || Legendary || 0.5 || 50 Clears
+|-
+| Flower Paradise || Charti || Legendary || 0.5 || 50 Clears
+|-
+| Flower Paradise || Kasib || Legendary || 0.5 || 50 Clears
+|-
+| Snowpoint Temple || Chilan || Legendary || 0.5 || 50 Clears
+|-
+| Snowpoint Temple || Roseli || Legendary || 0.5 || 100 Clears
 |}
 
 Soon™
