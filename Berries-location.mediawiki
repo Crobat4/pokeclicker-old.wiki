@@ -1,4 +1,4 @@
-Berries removed in Official v0.9.4
+Berries removed in Official v0.9.4.
 
 <h1>Hoenn</h1>
 
@@ -129,4 +129,5 @@ Soon™
 
 ----
 
-Not going to add berries in Alola onwards
+Not going to add berries in Alola onwards.
+With recent changes in dungeon loot (tiered loot), the tiers of this list are probably not final.
