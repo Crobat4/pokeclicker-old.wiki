@@ -1,5 +1,5 @@
 Since devs will probably remove them from the official wiki
-# Hoenn
+<h1> Hoenn</h1>
 ## Meteor Falls
 * Cornn
 
