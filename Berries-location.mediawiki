@@ -1,0 +1,44 @@
+Since devs will probably remove them from the official wiki
+# Hoenn
+## Meteor Falls
+* Cornn
+
+{| class="wikitable" style="margin:auto"
+! Dungeon           !! Berry  !! Tier      !! Weight !! Requirement
+|-
+| Meteor Falls  || Cornn  || Common    || 4      || -
+|-
+| rowspan="3" | Magma Hideout || Tamato || Rare      || 2      || -
+|-
+|               || Spelon || Legendary || 0.5    || -
+|-
+||               || Chople || Legendary || 0      || 250 Clears
+|-
+||             | Sky Pillar    || Durin  || Common    || 3.5    || -
+|}
+{| class="wikitable" style="margin:auto"
+! Region              !! Dungeon           !! Berry  !! Tier      !! Weight !! Requirement
+|-
+| Sinnoh || Oreburgh Gate     || Watmel || Epic      || 2      || -
+|-
+| Sinnoh || Oreburgh Gate     || Shuca  || Epic      || 1      || 50 Clears
+|-
+| Sinnoh || Oreburgh Gate     || Chople || Legendary || 0      || 150 Clears
+|-
+| Sinnoh || Valley Windworks  || Pamtre || Common    || 3.5    || -
+|-
+| Sinnoh || Valley Windworks  || Belue  || Common    || 3.5    || -
+|-
+| Sinnoh || Solaceon Ruins    || Payapa || Epic      || 1      || 75 Clears
+|-
+| Sinnoh || Lake Valor        || Kebia  || Epic      || 1      || 50 Clears
+|-
+| Sinnoh || Lake Valor        || Chople || Epic      || 1      || 150 Clears
+|-
+| Sinnoh || Lake Verity       || Chilan || Epic      || 1      || 50 Clears
+|-
+| Sinnoh || Mt. Coronet North || Kelpsy || Common    || 3.5    || -
+|}
+
+Soon™
+
