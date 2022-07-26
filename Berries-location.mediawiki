@@ -1,4 +1,4 @@
-Since devs will probably remove them from the official wiki
+<h3>Berries removed in Official v0.9.4</h3>
 
 <h1>Hoenn</h1>
 
