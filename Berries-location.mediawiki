@@ -1,7 +1,6 @@
 Since devs will probably remove them from the official wiki
-<h1> Hoenn</h1>
-## Meteor Falls
-* Cornn
+
+<h1>Hoenn</h1>
 
 {| class="wikitable" style="margin:auto"
 ! Dungeon           !! Berry  !! Tier      !! Weight !! Requirement
@@ -10,34 +9,58 @@ Since devs will probably remove them from the official wiki
 |-
 | rowspan="3" | Magma Hideout || Tamato || Rare      || 2      || -
 |-
-|               || Spelon || Legendary || 0.5    || -
+|                             || Spelon || Legendary || 0.5    || -
 |-
-||               || Chople || Legendary || 0      || 250 Clears
+||                            || Chople || Legendary || 0      || 250 Clears
 |-
-||             | Sky Pillar    || Durin  || Common    || 3.5    || -
+|            || Sky Pillar    || Durin  || Common    || 3.5    || -
 |}
+
+<h1>Sinnoh</h1>
 {| class="wikitable" style="margin:auto"
-! Region              !! Dungeon           !! Berry  !! Tier      !! Weight !! Requirement
+! Dungeon           !! Berry  !! Tier      !! Weight !! Requirement
 |-
-| Sinnoh || Oreburgh Gate     || Watmel || Epic      || 2      || -
+| Oreburgh Gate     || Watmel || Epic      || 2      || -
 |-
-| Sinnoh || Oreburgh Gate     || Shuca  || Epic      || 1      || 50 Clears
+| Oreburgh Gate     || Shuca  || Epic      || 1      || 50 Clears
 |-
-| Sinnoh || Oreburgh Gate     || Chople || Legendary || 0      || 150 Clears
+| Oreburgh Gate     || Chople || Legendary || 0      || 150 Clears
 |-
-| Sinnoh || Valley Windworks  || Pamtre || Common    || 3.5    || -
+| Valley Windworks  || Pamtre || Common    || 3.5    || -
 |-
-| Sinnoh || Valley Windworks  || Belue  || Common    || 3.5    || -
+| Valley Windworks  || Belue  || Common    || 3.5    || -
 |-
-| Sinnoh || Solaceon Ruins    || Payapa || Epic      || 1      || 75 Clears
+| Solaceon Ruins    || Payapa || Epic      || 1      || 75 Clears
 |-
-| Sinnoh || Lake Valor        || Kebia  || Epic      || 1      || 50 Clears
+| Lake Valor        || Kebia  || Epic      || 1      || 50 Clears
 |-
-| Sinnoh || Lake Valor        || Chople || Epic      || 1      || 150 Clears
+| Lake Valor        || Chople || Epic      || 1      || 150 Clears
 |-
-| Sinnoh || Lake Verity       || Chilan || Epic      || 1      || 50 Clears
+| Lake Verity       || Chilan || Epic      || 1      || 50 Clears
 |-
-| Sinnoh || Mt. Coronet North || Kelpsy || Common    || 3.5    || -
+| Mt. Coronet North || Kelpsy || Common    || 3.5    || -
+|-
+| Lake Acuity || Colbur || Epic || 1 || 50 Clears
+|-
+| Lake Acuity || Payapa || Epic || 1 || 75 Clears
+|-
+| Lake Acuity || Kebia || Epic || 1 || 75 Clears
+|-
+| Spear Pillar || Babiri || Epic || 1 || 100 Clears
+|-
+| Spear Pillar || Passho || Epic || 1 || 100 Clears
+|-
+| Spear Pillar || Haban || Legendary || 0 || 100 Clears
+|-
+| Spear Pillar || Apicot || Legendary || 0 || 1500 Clears
+|-
+| Spear Pillar || Lansat || Legendary || 0 || 1500 Clears
+|-
+| Distortion World || Nomel || Common || 3.5 || -
+|-
+| Distortion World || Nomel || Common || 3.5 || -
+|-
+| Distortion World || Nomel || Common || 3.5 || -
 |}
 
 Soon™
