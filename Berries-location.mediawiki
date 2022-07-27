@@ -122,7 +122,70 @@ Snowpoint Temple    || Chilan || Legendary || 0.5 || 50 Clears
 |}
 
 <h1>Unova</h1>
-Soon™
+{| class="wikitable" style="margin:auto"
+! Dungeon           !! Berry  !! Tier      !! Weight !! Requirement
+|-
+|
+Floccesy Ranch      || Chilan || Epic      || 1.5    || 50 Clears
+|-
+| rowspan="2" |
+Liberty Garden      || Magost || Common    || 3      || -
+|-
+|                   || Occa   || Legendary || 0.5    || 50 Clears
+|-
+|
+Relic Passage       || Charti || Epic      || 1.5    || 50 Clears
+|-
+|
+Relic Castle        || Hondew || Common    || 3.25   || -
+|-
+|
+Lostlorn Forest     || Qualot || Common    || 3.75   || -
+|-
+|
+Chargestone Cave    || Wacan  || Epic      || 1      || 50 Clears
+|-
+|
+Mistralton Cave     || Pamtre || Common    || 3.75   || -
+|-
+|
+Celestial Tower     || Kasib  || Epic      || 1      || 50 Clears
+|-
+|
+Reversal Mountain   || Cornn  || Common    || 3      || -
+|-
+| rowspan="4" |
+Team Plasma Assault || Pomeg  || Common    || 3.75   || -
+|-
+|                   || Durin  || Epic      || 2      || 50 Clears
+|-
+|                   || Haban  || Epic      || 1      || 50 Clears
+|-
+|                   || Yache  || Epic      || 1      || 50 Clears
+|-
+|
+Cave of Being       || Payapa || Epic      || 1      || 50 Clears
+|-
+| rowspan="5" |
+Abundant Shrine     || Hondew || Common    || 3.5    || -
+|-
+|                   || Micle  || Legendary || 0      || 75 Clears
+|-
+|                   || Custap || Epic      || 0      || 75 Clears
+|-
+|                   || Rowap  || Epic      || 0      || 75 Clears
+|-
+|                   || Jaboca || Epic      || 0      || 150 Clears
+|-
+|
+Twist Mountain      || Nomel  || Common    || 3.75   || -
+|-
+|
+Moor of Icirrus     || Belue  || Common    || 3      || -
+|-
+|
+Pledge Grove        || Qualot || Common    || 3.5    || -
+|}
 
 <h1>Kalos</h1>
 Soon™
