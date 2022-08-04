@@ -1,4 +1,15 @@
-# Crobat fork Changelog
+# Crobat Fork Changelog
+
+## v0.2.11 - 8/3/2022
+* Added options to enable the use of Beast Balls (they can still be used if selected in ball selection)
+* Beast Balls won't be used with any other ball selected anymore
+* Hatchery: UI changes
+* Game optimized on hatchery modal close
+* Hatchery stores Pokémon IDs instead names in the save file
+* Removed form names from Pokémon with alternate forms in battle
+* Both Nidoran's names changed to Nidoran♂ and Nidoran♀ respectively
+* Fix: Pokémon in Safari not showing its gender
+* Fix: Fill hatchery button ignoring Pokérus filters
 
 ## v0.2.10 - 7/24/2022
 * Pokedex: Pokémon with gender differences can now be filtered
